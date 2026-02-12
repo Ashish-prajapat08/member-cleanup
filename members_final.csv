@@ -1,0 +1,6 @@
+name,email,signup_date,plan,notes,is_multi_plan
+Alice Wonderland,alice@wonder.land,2023-07-07,Plan C,VIP,False
+Bob,bob@outlook.com,,Plan A,,False
+John Doe,j.doe+filter@gmail.com,2023-01-22,Plan A,,False
+J4ne Smith,jane.smith@yahoo.com,2023-12-02,Plan B,,True
+John Doe,john.doe@gmail.com,2023-01-15,Plan A,,False
